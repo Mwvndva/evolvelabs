@@ -33,7 +33,7 @@ export const ProjectsSection = () => {
           image={cradleRunLogo}
           imageAlt="Cradle Run logo with African footprint symbolizing the journey across the cradle of mankind"
           ctaText="Join the Journey"
-          ctaUrl="https://cradlerun.com"
+          ctaUrl="https://cradlerun.site"
           index={1}
         />
       </div>
